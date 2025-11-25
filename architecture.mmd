@@ -1,0 +1,15 @@
+flowchart TD
+    A[📁 Upload CSV] --> B[📥 Ingestor<br/>Reads CSV + Computes Stats]
+    B --> C[🧠 Schema Detector (Gemini LLM)<br/>Infers Column Types + Rules]
+    C --> D[🧹 Cleaning Agent<br/>Cleans Columns Based on Schema]
+    D --> E[✔ Validation Agent<br/>Nulls | Types | Uniqueness | Score]
+    E --> F[📄 Insight Report Agent (Gemini)<br/>Generates Final Data Quality Report]
+    F --> G[⬇ Outputs<br/>Clean CSV • Logs • Report • Validation Score]
+
+    style C fill:#f3c4ff,stroke:#333,stroke-width:2px
+    style D fill:#c4ffda,stroke:#333,stroke-width:2px
+    style E fill:#c4d7ff,stroke:#333,stroke-width:2px
+    style F fill:#fff2c4,stroke:#333,stroke-width:2px
+    style A fill:#d2e4ff,stroke:#333,stroke-width:2px
+    style B fill:#e5ffd5,stroke:#333,stroke-width:2px
+    style G fill:#ffe2d5,stroke:#333,stroke-width:2px

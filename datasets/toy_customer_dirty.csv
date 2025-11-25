@@ -1,0 +1,5 @@
+id,name,age,email,signup_date
+1, "Alice  ", 29, alice@example.com, 2021-01-05
+2, "Bob", "thirty", bob_at_example.com, 05/02/2021
+3, "Charlie", , charlie@example.com, 2021-03-10
+4, "Alice", 29, alice@example.com, 2021-01-05
